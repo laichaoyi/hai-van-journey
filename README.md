@@ -4,7 +4,7 @@
 
 **Một chuyến tàu 3D qua miền Trung Việt Nam ngay trong trình duyệt.**
 
-A cinematic browser-based railway journey from Đà Nẵng to Huế, inspired by Vietnam's SE passenger trains and the Hải Vân Pass. A Vietnamese adaptation of [Golden Line](https://github.com/StarKnightt/golden-line), built with Three.js and WebGPU.
+
 
 **Demo dự kiến / Planned demo:** https://laichaoyi.github.io/hai-van-journey/ (available after the GitHub Pages workflow deploys successfully).
 
