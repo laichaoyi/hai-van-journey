@@ -6,7 +6,7 @@
 
 
 
-**Demo dự kiến / Planned demo:** https://laichaoyi.github.io/hai-van-journey/ (available after the GitHub Pages workflow deploys successfully).
+**Demo dự kiến / Planned demo:** https://laichaoyi.github.io/hai-van-journey/
 
 ## Tính năng / Features
 
