@@ -1,0 +1,17 @@
+node_modules/
+dist/
+refs/
+.world-check/
+.shots/
+*.log
+
+*.mp4
+stills/
+
+# Generated single-file build and local/private media
+/index.html
+/src/audio/samples/*.mp3
+/src/audio/samples/*.m4a
+.env
+.env.*
+*.webm
